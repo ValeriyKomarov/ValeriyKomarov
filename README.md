@@ -1,5 +1,5 @@
 ## Hi there 👋
-**I'm Valeriy, Data Analyst**⚡
+### **I'm Valeriy, Data Analyst**⚡
 
 - 👓 I’m graduated from the Yandex Practicum
 - 📓 I have interest in numbers and their patterns
